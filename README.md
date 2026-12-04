@@ -22,10 +22,7 @@ A Symfony bundle for comprehensive health checking of your application and its e
 
 ## Installation
 
-The package is not on Packagist yet, so register its GitHub repository first:
-
 ```bash
-composer config repositories.msstc4symfony-healthcheck vcs https://github.com/msstc4symfony/healthcheck-bundle
 composer require msstc4symfony/healthcheck-bundle
 ```
 

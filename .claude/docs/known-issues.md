@@ -343,8 +343,8 @@ Rector превращает литерал `[StoreFactory::class, 'createStore']
   `CheckerLabel::of()` глотает исключение `checkerLabel()` и пустую метку → класс: вызывается в ветках отчёта
   об ошибке, бросающая метка иначе роняла всю пробу (ревью 2.1.0, CR-001).
 - **s5** уже покрыт: `HealthCheckerAutoDetectionPassTest::testProcessPreservesChildCachePoolNameOverParent`.
-- **m5.** Порядок элементов класса `TestKernel` выправлен вручную; правило `ordered_class_elements`
-  в `.php-cs-fixer.dist.php` включить нельзя — файл `ExactFileRule` в `bundle-standard` (follow-up).
+- **m5.** Порядок элементов класса `TestKernel` выправлен вручную; правило `ordered_class_elements` включено
+  в шаблоне bundle-standard 3.1.0 (2026-10-22 UTC) и действует здесь.
 
 ## Elastica 7, 8 and 9 expose configuration differently
 
